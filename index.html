@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Raj-Ratna’s portfolio of browser games, interactive graphics and language tools in C.">
+<title>Raj-Ratna — Developer &amp; game maker</title>
+<link rel="stylesheet" href="cubes.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="mark" href="#home" aria-label="Raj-Ratna home">RR<span>✳</span></a>
+<nav><a href="#projects">Projects</a><a href="#offscreen">Hobbies</a><a href="https://github.com/Raj-Ratna45">GitHub ↗</a></nav></header>
+<main id="home">
+<section class="hero">
+<div>
+<small><b></b> Developer &amp; game maker</small>
+<h1>Raj-Ratna<span>.</span></h1>
+<p>I’m 19. I build browser games, experiment with interactive graphics, and write small tools in C.</p>
+<a class="cta" href="#projects">Explore my work <span>↓</span></a>
+</div>
+<figure>
+<div class="cubes-container" aria-hidden="true"><canvas class="cubes-canvas"></canvas></div>
+<figcaption>Move or tap to stir the cubes</figcaption>
+</figure>
+</section>
+<section id="projects">
+<div class="heading"><h2>Selected work</h2><small>01 — 04</small></div>
+<div class="grid">
+<article>
+<div class="art sun" aria-hidden="true"><strong>SUNSKIP</strong></div>
+<small>01 / JavaScript · Canvas</small><h3>Sunskip</h3>
+<p>One track, twelve stars, and a courier robot racing the sunset. Time each jump as the pace picks up.</p>
+<a href="https://raj-ratna45.github.io/sunskip/">Play the game ↗</a><a href="https://github.com/Raj-Ratna45/sunskip">Source ↗</a>
+</article>
+<article>
+<div class="art blocks" aria-hidden="true"><div></div></div>
+<small>02 / React · TypeScript</small><h3>Blog Last</h3>
+<p>Home to Block Blast, a spatial puzzle where you fit shapes onto a grid and clear rows and columns.</p>
+<a href="https://github.com/Raj-Ratna45/block-blast">View on GitHub ↗</a>
+</article>
+<article>
+<div class="art grammar" aria-hidden="true"><div>&gt; She <del>play</del> cricket.<br>→ She <ins>plays</ins> cricket.</div></div>
+<small>03 / C11 · Command line</small><h3>Grammar Predictor</h3>
+<p>Type a pronoun for next-word suggestions, or enter a sentence to check common verb and article mistakes.</p>
+<a href="https://github.com/Raj-Ratna45/grammar-predictor">View on GitHub ↗</a>
+</article>
+<article>
+<div class="art site" aria-hidden="true">RR<span>✳</span></div>
+<small>04 / HTML · CSS · WebGL</small><h3>Personal portfolio</h3>
+<p>The site you’re exploring. I adapted a grid of 3D cubes to respond to your pointer and send out ripples on tap.</p>
+<a href="https://github.com/Raj-Ratna45/portfolio">View on GitHub ↗</a>
+</article>
+</div>
+</section>
+<section id="offscreen">
+<small><b></b> Hobbies</small>
+<h2>After the last commit</h2>
+<div class="sports">
+<div><small>01 / Cricket</small><p>Reading the field and finding the gap.</p></div>
+<div><small>02 / Volleyball</small><p>Timing a jump and setting up a teammate.</p></div>
+<div><small>03 / Free Fire esports</small><p>Calling the next rotation with my squad.</p></div>
+</div>
+</section>
+</main>
+<footer><strong>Raj-Ratna</strong><a href="https://github.com/Raj-Ratna45">@Raj-Ratna45 ↗</a><a href="#home">Back to top ↑</a></footer>
+<script src="cubes.js"></script>
+<script>
+const grid = document.querySelector('.cubes-container');
+if (!mountCubes(grid, {gridSize:10,faceColor:'#153e32',edgeColor:'#94f8be',rippleColor:'#ff9c59',gap:.14,maxAngle:45,radius:3,edgeWidth:1.35,perspective:.28})) {
+  grid.classList.add('fallback');
+  document.querySelector('figcaption').hidden=true;
+}
+</script>
+</body>
+</html>
